@@ -1,0 +1,10 @@
+[theme]
+# Premium 2026 Theme (Neon Green & Modern Dark)
+primaryColor = "#00FFA3"
+backgroundColor = "#0A0B10"
+secondaryBackgroundColor = "#151821"
+textColor = "#E2E8F0"
+font = "sans serif"
+
+[server]
+headless = true
