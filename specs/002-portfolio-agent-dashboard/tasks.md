@@ -31,12 +31,12 @@
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete.
 
-- [ ] T006 Implement application settings and provider configuration in `src/portfolio_agent_dashboard/config.py`
-- [ ] T007 Implement internal authenticated session helpers in `src/portfolio_agent_dashboard/auth.py`
-- [ ] T008 [P] Define upload, company, variable, and snapshot models in `src/portfolio_agent_dashboard/models/portfolio.py`
-- [ ] T009 [P] Define persona, agent run, and commentary bundle models in `src/portfolio_agent_dashboard/models/commentary.py`
-- [ ] T010 Implement shared session and selector state management in `src/portfolio_agent_dashboard/app_state.py`
-- [ ] T011 Establish authenticated page routing and shared navigation in `ma_dashboard.py`
+- [x] T006 Implement application settings and provider configuration in `src/portfolio_agent_dashboard/config.py`
+- [x] T007 Implement internal authenticated session helpers in `src/portfolio_agent_dashboard/auth.py`
+- [x] T008 [P] Define upload, company, variable, and snapshot models in `src/portfolio_agent_dashboard/models/portfolio.py`
+- [x] T009 [P] Define persona, agent run, and commentary bundle models in `src/portfolio_agent_dashboard/models/commentary.py`
+- [x] T010 Implement shared session and selector state management in `src/portfolio_agent_dashboard/app_state.py`
+- [x] T011 Establish authenticated page routing and shared navigation in `ma_dashboard.py`
 
 **Checkpoint**: Foundation ready - user story work can begin.
 
@@ -50,10 +50,10 @@
 
 ### Implementation for User Story 1
 
-- [ ] T012 [US1] Implement upload validation rules and analyst-facing error mapping in `src/portfolio_agent_dashboard/services/validation.py`
-- [ ] T013 [US1] Implement upload normalization, nested dictionary assembly, and lineage capture in `src/portfolio_agent_dashboard/services/ingest.py`
-- [ ] T014 [US1] Build the upload and validation workflow UI in `src/portfolio_agent_dashboard/ui/upload_page.py`
-- [ ] T015 [US1] Wire validated upload persistence and availability into `ma_dashboard.py`
+- [x] T012 [US1] Implement upload validation rules and analyst-facing error mapping in `src/portfolio_agent_dashboard/services/validation.py`
+- [x] T013 [US1] Implement upload normalization, nested dictionary assembly, and lineage capture in `src/portfolio_agent_dashboard/services/ingest.py`
+- [x] T014 [US1] Build the upload and validation workflow UI in `src/portfolio_agent_dashboard/ui/upload_page.py`
+- [x] T015 [US1] Wire validated upload persistence and availability into `ma_dashboard.py`
 
 **Checkpoint**: User Story 1 is independently functional when uploads become selectable analysis candidates.
 
